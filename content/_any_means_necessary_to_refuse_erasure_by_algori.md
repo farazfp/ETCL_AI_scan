@@ -1,0 +1,15 @@
+## Any Means Necessary to Refuse Erasure by Algorithm: Lillian-Yvonne Bertram’s Travesty Generator
+
+**3.b.vi Focal Points > AI and ‘social’ > Humanity (Community; Connection; Division; Dominance…)**
+3.c.ii (research, forms of output); 3.b.v (determinism, diversity, and justice)
+#resistance; #digital poetics; #opacity; #race/justice; #critical code studies
+
+Author: Zach Whalen
+
+Thomas:
+
+Whalen, Zach. 2023. “‘Any Means Necessary to Refuse Erasure by Algorithm:’ Lillian-Yvonne Bertram’s Travesty Generator.” DHQ: Digital Humanities Quarterly 17 (2). https://www.digitalhumanities.org/dhq/vol/17/2/000707/000707.html.
+
+Whalen explores the field of digital poetry, defining ‘Critical Code Studies’ as ‘a practical method of inquiry that applies literary and critical hermeneutics to computer code’ and arguing that ‘for works where the code is finite and legible but what the code generates is practically… infinite (or infinitesimally brief), the code must be the poem’. Aiming to display that digital poetry is no ‘mere novelty’, Whalen studies Lillian-Yvonne Bertram’s collection of digital poetry ‘Travesty Generator’, within which he argues ‘seeds of meaning saturate all possible surfaces’ with ‘familiar, situated, and ideologically specific’ ideas. To explore their ‘nuances, complexities, and their lineage within digital poetics’, Whalen outlines the ways Bertram has built and innovated upon poets like Montfort via examining three parallels. First highlighted is Montfort’s “Through the Park”, which makes implications on language and implicitly invites readers to run its code. Contrastingly, Bertram’s “Counternarratives” shifts ‘from the generic to the particular’, illustrating the opacity of search algorithms by inviting readers to speculate on implied code whilst preventing retreat to the ‘algorithmic distance of a travesty’. Bertram thereby refuses ‘to let the machinery of language or Python control the narrative’, which opens ‘paths to resistance’.
+
+Comparing Bertram’s “three_last_words” to Montfort’s “I AM THAT I AM”, Whalen argues ‘Montfort’s permutations create a beginning’ whilst ‘Bertram’s memorialize endings’ by ‘directly addressing the physical environment of computing’ and presenting the ‘volatility of memory as the entanglement of poetic representation, police brutality, and technical limitation’. Whalen finally explores how Bertram’s “A NEW SERMON ON THE WARPLAND” compares with Montfort, but especially Knowles’ “A House of Dust” and Brooks’ 1987 corpus of poetry. He highlights that the ‘locations’ of Bertram’s code are more ‘active, violent, or disrupted’ than Knowles’, oftentimes ‘liminal states of being’. Bertram’s program makes a choice with no freedom, echoing slavery imagery and coming back to ‘the prison house of language that Knowles’ is playfully resisting’. Overall, Whalen concludes that Bertram uses ‘computer-generated poetry to critique, resist, and replace narratives of oppression’, making ‘explicit and specific what is elsewhere algorithmically insidious and ambivalent’ by speaking ‘past the filter’ and demonstrating that ‘simply moving forwards in time’ does not constitute progress.

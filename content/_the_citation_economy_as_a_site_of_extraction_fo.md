@@ -1,0 +1,11 @@
+## The Citation Economy as a Site of Extraction for Surveillance Publishing
+
+3.c.v.2 Focal Points > AI and ‘scholarship’ > Infrastructures > Publishing, communication, engagement
+3.a.i (open access); 3.a.ii (open data)
+#surveillance publishing; #metrics; #extraction; #labour; #academic freedom
+
+Ishita:
+
+Colbert-Lewis, Danielle, Lawrence Maminta, Kelly McElroy, Graeme Slaght, and Mark Swartz. 2024. “The Citation Economy as a Site of Extraction for Surveillance Publishing.” Canadian Journal of Academic Librarianship 10 (December): 1–22. https://doi.org/10.33137/cjal-rcbu.v10.43293.
+
+Colbert-Lewis et. al examines the relationship between surveillance publishing and citation economy. The authors argue academic publishing has become a powerful mechanism for surveillance and data extraction, controlled by a small number of dominated companies like RELIX and Thomson Reuters. The scholarly publishing now operates as a site of data commodification and technological exploitation, where the companies capture surplus value through the publishing lifecycle. The extraction of publishing is reinvested into their data analytics products and sold back to the universities who use these opaque, proprietary metrics to evaluate and surveil their employees' performance that often conflict with principles of academic freedom. This process is termed ‘surveillance publishing’. The authors emphasize that surveillance and citation metrics are intertwined. The ‘citation economy’ assigns economic and reputational value to scholarly output using metrics such as impact value and counts. Academics unintentionally contribute to these surveillance driven data systems shaping these metrics by contributing data and labour. Importantly, these metrics reinforce behavioural control over researchers, forcing them to adjust their work in accordance with their system, often detriment the integrity and quality of their research. Drawing examples, the authors also point out how the companies profiting from academic data also provide services to law enforcement, immigration sector using our data, therefore, it is crucial to address surveillance publishing. They recommend the shareholders to inform themselves, say no to exploitative practices and build alternative models and infrastructures to conduct scholarly communication in an ethical manner.

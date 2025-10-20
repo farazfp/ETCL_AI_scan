@@ -1,0 +1,15 @@
+## Provocations from the Humanities for Generative AI Research
+
+**3.c.i Focal Points > AI and ‘scholarship’ > Research, methods and practices**
+3.b.v (determinism, diversity, and justice); 3.c.v.1 (organisational)
+#elite capture; #epistemology; #cultural specificity; #small models; #interdisciplinarity
+
+URL: https://arxiv.org/abs/2502.19190
+
+Thomas:
+
+Klein, L., Martin, M., Brock, A., Antoniak, M., Walsh, M., Johnson, J. M., ... & Mimno, D. (2025). Provocations from the humanities for generative ai research. arXiv preprint https://arxiv.org/abs/2502.19190
+
+Klein et al. explore the stakes of engaging with AI by juxtaposing the humanistic scholar’s investigation of the ‘human’ with the ‘anti-human’ appraoch of AI, a dichotomy they contextualize within late-stage capitalism. Klein et al. argue a form of ‘elite capture’ simultaneously valorizes and marginalizes the humanities which means attempts by AI researchers to consider the ‘humanistic perspective’ instead perpetrate an ‘epistemology of ignorance’ by treating it as ‘basically a style or mode’. Instead, applying humanistic theories requires a combination of ‘minute specificity and sweeping breadth’ of knowledge, meaning AI’s generalist, binary approach ‘distorts “culture’ to content’. AI programs thereby conduct a ‘statistical enactment of… ideology’, imposing an objectivist European modernist framework of understanding upon the data. This binary conception of data is highlighted within ideas of ‘pure’ versus ‘toxic’ training data, which dismiss that the material inherently ‘reflects cultures and consists of expressions of those cultures’. Even content not being included ‘biases’ the rest of the data, so the best practices of open scholarship cannot fix the root issue - the only way to resolve the issues caused by ‘bias’ is to target the sources of the underlying structural problems.
+
+Klein et al. argue this flawed situation was fostered by the relationship of ‘corporate spokespeople parroting AI hype’ to research - and that this relationship’s politicization should be a particular source of concern. Klein et al. believe the current corporate approach is fundamentally flawed because ‘the idea that that we could ever build a model of artificial “general” intelligence is… a fool’s errand… uninformed by how intelligence actually works’, AI perpetually failing to recognize the human. Klein et al. argue AI can still serve a purpose, however. They propose AI with smaller datasets will produce more accurate information when tailored for specific topics and with input from experts of the humanities. Humanists cannot solely effect change, however, as ‘technical researchers must recognize the institutional asymmetries’ of administrative support and funding available to ensure development of ‘humanistic’ AI is a truly equal and interdisciplinary effort. Finally, it must be be understood that ‘the goal of a single universal source of “intelligence” is a fraught endeavor’, because there is no ‘end-point’ in humanities – there is no conclusive summary of the human experience.

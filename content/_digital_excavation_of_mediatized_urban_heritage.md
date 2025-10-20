@@ -1,0 +1,11 @@
+## Digital Excavation of Mediatized Urban Heritage: Automated Recognition of Buildings in Image Sources | Article | Urban Planning
+
+**4.b Application Areas > Metadata suggestions, filling**
+4.d (specific workflows/services to facilitate or enhance scholarly activity); 3.c.i (research, methods and practices)
+#computer vision; #repositories; #bias; #crowdsourcing; #interdisciplinarity
+
+URL: https://www.cogitatiopress.com/urbanplanning/article/view/3096
+
+Thomas: Mager, Tino and Hein, C.. 2020. "Digital Excavation of Mediatized Urban Heritage: Automated Recognition of Buildings in Image Sources". Urban Planning. https://doi.org/10.17645/up.v5i2.3096
+
+Mager and Hein consider how developing technologies affect architectural research and urban planning, especially considering the ‘graphic representation of spatial ideas’. For example, they argue that because depictions of theoretical buildings have long influenced architectural styles, VR can be used to remove the spatial abstractions of designs. Primarily, Mager and Hein focus on online image repositories, arguing that because they enable wider study of photographed buildings they are ‘a blessing for research’. However, repositories are often ‘legally constrained’, and current image search functions require labels to be systematically assigned to images by humans, so low resources or human error can cause images to slip into obscurity. To solve the latter issue, ArchiMediaL is developing AI to automatize image searching, offering ‘the long-term possibility of identifying all existing photographic sources for a building’. However, AI struggles to recognize buildings from images taken with different angles, focal length, or film, and therefore requires a training database of crowdsourced image annotations, which risks replicating biases within the algorithm. Because of this, Mager and Hein argue a ‘multidisciplinary team that operates at the interface between quantitative and qualitative methods’ is needed, emphasizing development of research AI as a collaborative activity.

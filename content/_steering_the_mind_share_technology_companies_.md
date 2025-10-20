@@ -1,0 +1,11 @@
+## Steering the Mind Share: Technology Companies, Policy and Artificial Intelligence Research in Universities.
+
+**3.c.v.1 Focal Points > AI and ‘scholarship’ > Infrastructures > Organisational**
+3.a.iv (open science); 3.c.v.2 (publishing, communication, engagement)
+#corporate influence; #open science; #policy; #conflicts of interest; #labs
+
+Ishita:
+
+Gulson, Kalervo N., and P. Taylor Webb. 2023. “Steering the Mind Share: Technology Companies, Policy and Artificial Intelligence Research in Universities.” Discourse: Studies in the Cultural Politics of Education 44 (2): 195–207. https://doi.org/10.1080/01596306.2021.1981828.
+
+Kalervo and Webb explore how technology companies are reshaping the landscape of AI research within universities. Drawing data from a broader international project, the authors investigates into three key areas: the impact of technology companies on AI research content and practices, the policy frameworks fostering collaborations between academia and industry and the role of ‘open science’ in moving ideas about AI from universities to companies; through ten interviews with computer scientists working in Canadian, Australian and European universities' AI lab and one member of Canadian Institute of Advance Research (CIFAR).The study highlights the significant influence of technology companies, evident through the rapid integration of EdTech products in classrooms and their active role n in academic research. The boundaries between academic and corporate research have become extremely porous, with technology companies like Google, not only funding but actively steering the research direction. Meanwhile, national policies such as Canada’s Pan- Canadian Artificial Intelligence, facilitate these companies' influence in AI research by encouraging industry-university partnerships. Although corporate involvement accelerates innovation and resource access, it also raises concerns regarding conflict of interest and corporatization of open science. The authors contend that rather than acting as an outside entity, technology companies are embedded with university ecosystems, and their funding intensifies existing feedback loops among technology companies, policy makers and academics.

@@ -1,0 +1,17 @@
+## AI for managing open innovation: Opportunities, challenges, and a research agenda
+
+**3.c.i Focal Points > AI and ‘scholarship’ > Research, methods and practices**
+3.c.v.1 (organisational); 3.c.v.3 (accountability-related)
+#open innovation; #management; #coordination; #partnering; #IP; #evaluation
+
+Author: Thijs Broekhuizen; Henri Dekker; Pedro de Faria; Sebastian Firk; Dinh Khoi Nguyen; Wolfgang Sofka
+
+URL: https://www.sciencedirect.com/science/article/pii/S0148296323005556
+
+Thomas:
+
+Broekhuizen, Thijs, Henri Dekker, Pedro De Faria, Sebastian Firk, Dinh Khoi Nguyen, and Wolfgang Sofka, ‘AI for Managing Open Innovation: Opportunities, Challenges, and a Research Agenda’, Journal of Business Research 167 (November 2023): 114196. https://doi.org/10.1016/j.jbusres.2023.114196.
+
+Broekhuizen et al. systematically analyze how AI could be applied to the complex, unstructured task of ‘open innovation’, a possible business opportunity they believe has been insufficiently explored. They define ‘Open innovation’ as ‘the practice of leveraging external ideas, resources, and capabilities to improve innovation outcomes’, and propose AI could minimize its inherent managerial challenges. To prove this, the authors form a framework that considers the three abilities involved in AI’s agreed possible applications to management (involving ‘mapping’, ‘coordinating’, and ‘controlling’), and assess how applicable their constituent functions are to the challenges of the three stages of open innovation (involving ‘initiation’, ‘development’, and ‘realization’). In the stage of ‘initiation’, they propose AI could scout for distant knowledge partners, detect relevant information gaps and opportunities, and forecast conflicts. During the ‘development’ stage, AI could develop complementarity between partners' knowledge stocks, integrate knowledge whilst safeguarding intellectual property, and monitor partners for violations or conflicts within the relationship. Finally, during the ‘realization’ stage the authors argue AI could comprehensively evaluate business opportunities, optimize resource deployment, and diagnose or remedy intellectual property violations.
+
+The resultant matrix represents a ‘heatmap’ which managers can use to locate the intersections of open innovation and AI that possess the most severe challenges, beneficial opportunities, and ready implementation. Whilst they explore this, the authors distinguish between three driving factors for research opportunities, including ‘current technological limitations of AI and potential future applications’, ‘organizational aspects of AI adoption’, and ‘various AI-induced outcomes’. Accordingly, they structure their conclusions into research questions surrounding ‘technological pace of AI in the OI context’, ‘challenges associated with AI adoption in OI’, and ‘OI consequences after AI implementation’. Overall, Broekhuizen et al. believe this study ‘underscores the significance of the human-side of AI’ by demonstrating AI’s valuable role in assisting management. They also conclude that AI’s ability to search for corporate partners will be its greatest impact in open innovation, as they argue it will both incentivize openness and reputability of companies and increase the need for them to keep sensitive data secure.

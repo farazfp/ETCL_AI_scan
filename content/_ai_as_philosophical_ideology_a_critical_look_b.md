@@ -1,0 +1,18 @@
+## AI as Philosophical Ideology: A Critical look back at John McCarthy’s Program
+
+**2.a.i Essential Contexts > AI foundations > Histories and theories of AI **
+2.a.iii (ethics/philosophy of AI); 3.b.v (determinism, diversity, and justice); 3.b.vi (humanity) #ideology; #determinism; #control; #ethics; #critical #abstraction #DH; #power
+
+Author: Marc M. Anderson
+
+URL: https://doi.org/10.1007/s13347-024-00731-1
+
+Thomas:
+
+Anderson, Marc M. “AI as Philosophical Ideology: A Critical Look Back at John McCarthy’s Program.” Philosophy & Technology 37, no. 2 (March 19, 2024): 44. https://doi.org/10.1007/s13347-024-00731-1.
+
+This paper critically analyzes the synthesis of McCarthy’s AI development program, identifying its goals’ nature, purpose, relationship to society, and implications upon morality and social control. Firstly, Anderson considers the most problematic themes of McCarthy’s early and middle writings, identifying assumptions that: language is ‘mechanical’; a ‘truly intelligent machine’ would ‘accept mechanical efficiency as its pre-eminent mode of engaging its own unity’; there is ‘a sort of contradiction in suspension – of intuition with randomness’; ‘replicating the ostensibly mechanical part of human thinking will replicate human thinking’; ‘knowledge takes precedence over act’; mind can be understood ‘in a component’; ‘mental qualities can be imputed insofar as they can account for behaviour’; a ‘consequentialist outlook’ is correct; ‘approximations are sufficient for formal manipulation’; and there is ‘compatibilism between free will and the material object world’.
+
+Anderson then argues McCarthy’s later works consolidated his stance by replacing ‘tentative assumptions’ with ‘statements whose linkages with contemporaneous analytic philosophy are made unequivocally’ and thereby present AI as ‘the outcome of a certain philosophical way of looking at the world’. Here, Anderson emphasizes McCarthy’s: biases towards objectivism, scientism, and analytic behaviourism; tendency to enable progress in AI by waiting to identify risks; positioning of philosophy as subordinate ‘handmaiden’ to science; and uneasy presupposition humans have innate knowledge of the world’s object character (which AI will need added). Anderson argues McCarthy’s apparent step back in his final paper by promoting a neural-network paradigm instead of a symbolic AI paradigm ‘is really a step sideways in order to bypass some of the competition’. McCarthy’s assertion here that a ‘logical approach would be worth pursuing even if the intellectually lazy evolutionary approach won the race’ crucially reveals that ‘scientifically satisfying’ and ‘logically comprehensible’ are ‘at heart, euphemisms for modes of control’. Therefore, the sum of the ‘ethical’ aspects, ‘philosophical’ aspects, and ‘competitive’ nature of McCarthy’s program give it all the fundamental ‘characteristics of an ideological program’.
+
+This ideology has had deep direct influence, for example by joining AI ethics to consequentialist dilemmas like the ‘Trolley problem’, and deep indirect influence, for example by influencing a modular and component technical approach. Anderson argues this ‘ideology’ was caused by McCarthy’s motive of making a ‘servile’ and ‘stripped down model of human mental engagement without emotional qualities’. Overall, Anderson argues McCarthy’s conception of AI as a ‘perfectly rational abstraction of human thinking’ involves severe misconceptions around rationality, and has ‘come to serve as a blind for increasing techno-corporate control of society’ with its propagation of the belief that ‘AI systems should be controlled as servants’.
